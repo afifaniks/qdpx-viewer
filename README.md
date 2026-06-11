@@ -1,5 +1,10 @@
 # QDPX Annotation Viewer
 
+![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+![Runs 100%25 client--side](https://img.shields.io/badge/runs-100%25%20client--side-success)
+![REFI--QDA](https://img.shields.io/badge/format-REFI--QDA%20.qdpx-orange)
+![Built with Claude Code](https://img.shields.io/badge/built%20with-Claude%20Code-9146FF)
+
 A small, single-purpose, browser-based viewer for **REFI-QDA `.qdpx`** project
 exports (the standard interchange format used by QDA software such as
 ATLAS.ti, MAXQDA, NVivo, and Taguette). It renders coded passages directly in
@@ -72,6 +77,10 @@ The viewer:
 Everything runs client-side. Your `.qdpx` file is read directly by your
 browser's JavaScript and is never sent to a server.
 
+
+## Disclosure
+
+This project was built collaboratively with [Claude Code](https://claude.com/claude-code).
 
 ## License
 
